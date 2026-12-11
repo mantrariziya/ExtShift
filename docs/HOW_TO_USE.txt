@@ -1,0 +1,5 @@
+MantOS ExtShift - How to Use
+
+1. Browse Target Folder.
+2. Enter Old Extension and New Extension.
+3. Click Change Extensions.
